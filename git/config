@@ -24,3 +24,8 @@
         gpgsign = true
 [init]
 	defaultBranch = main
+[credential "https://faui1-gitlab.cs.fau.de"]
+	helper = 
+	helper = !/usr/bin/glab auth git-credential
+[gpg "ssh"]
+	allowedSignersFile = /home/clr/.config/git/allowed_signers
