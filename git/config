@@ -28,4 +28,4 @@
 	helper = 
 	helper = !/usr/bin/glab auth git-credential
 [gpg "ssh"]
-	allowedSignersFile = /home/clr/.config/git/allowed_signers
+	allowedSignersFile = ~/.config/git/allowed_signers
