@@ -26,6 +26,6 @@
 	defaultBranch = main
 [credential "https://faui1-gitlab.cs.fau.de"]
 	helper = 
-	helper = !/usr/bin/glab auth git-credential
+	helper = !glab auth git-credential
 [gpg "ssh"]
 	allowedSignersFile = ~/.config/git/allowed_signers
